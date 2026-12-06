@@ -331,6 +331,7 @@ for _, gamepad in ipairs({ false, true }) do
 			sim:openProfessions(164)
 			sim:advance(0.2)
 			press(sim, tradewindTab(sim))
+			sim:advance(2)
 			local craft = lines(sim)
 			check(
 				has(craft, "Rough Sharpening Stone") and has(craft, "25c"),
@@ -338,9 +339,11 @@ for _, gamepad in ipairs({ false, true }) do
 			)
 			check(has(craft, "Altsmith"), "Craft now lists the other character's craft: " .. table.concat(craft, "; "))
 			click(sim, subTab(sim, "Shopping"))
+			sim:advance(2)
 			local shopping = lines(sim)
 			check(has(shopping, "Rough Stone") and has(shopping, "60c"), "Shopping: " .. table.concat(shopping, "; "))
 			click(sim, subTab(sim, "Characters"))
+			sim:advance(2)
 			local characters = lines(sim)
 			check(
 				has(characters, "Altsmith") and has(characters, "Blacksmithing 30, Mining 30"),
