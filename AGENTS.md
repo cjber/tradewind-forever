@@ -55,6 +55,19 @@ Release: `.agents/skills/release/SKILL.md`.
 - ForeverCore ships first: bump the pin in `tools/forever-core.txt` and the TOC's `X-Forever-Core` together, only to a
   release `wowaddon --flavor forever info cf:1796337` shows as `latest`.
 
+## Core flows
+
+The flows players rely on, each walked by a scenario that must stay green (WFA-41). A change to
+how one behaves ships as a CurseForge beta first.
+
+- Click the Tradewind side tab in the Professions window, or type `/tradewind`, and the page opens: `tests/sim/professions_page_scenario.lua`
+- Craft now ranks what each character can make from its own bags by profit per craft: `tests/sim/professions_page_scenario.lua`
+- Search narrows the list by recipe name, and clearing it brings the rows back: `tests/sim/professions_page_scenario.lua`
+- Shopping lists the reagents to buy, priced where you buy them: `tests/sim/professions_page_scenario.lua`
+- Characters shows what is recorded for each character: `tests/sim/professions_page_scenario.lua`
+- Clicking a native Professions tab takes the window back from the page: `tests/sim/professions_page_scenario.lua`
+- The command in combat waits for combat to end, and a character with no profession is told so on screen: `tests/sim/professions_page_scenario.lua`
+
 ## Waivers
 
 WFA-28 exceptions, because no addon or public API holds them; what the client shows at a window wins over the

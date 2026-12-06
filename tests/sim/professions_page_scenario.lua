@@ -1,5 +1,6 @@
 -- The Tradewind page inside the native Professions window: the side tab, its three tabs, search, the tooltip, the
--- hand-off to the native pages, the command in and out of combat, and a character with no profession.
+-- hand-off to the native pages, the command in and out of combat, a character with no profession, and the priced
+-- Craft now, Shopping and Characters lists across two characters, with the gamepad interface off and on.
 -- luacheck: read globals scenario ADDON
 
 local ForeverCore = dofile("tests/forever_core.lua")
@@ -279,6 +280,79 @@ scenario("the report command lists the addon's own lines", function(sim)
 	slash(sim, "report")
 	sim:expectNoErrors(ADDON)
 end)
+
+-- A second character the player logged in on before, recorded with its own bags: Craft now and Characters list it, and
+-- Shopping adds its holdings to the reagents on hand.
+local function alt()
+	return {
+		TradewindForeverDB = {
+			schema = 1,
+			characters = {
+				["Altsmith-MockRealm"] = {
+					name = "Altsmith",
+					realm = "MockRealm",
+					class = "Warrior",
+					lastSeen = 1,
+					scannedAt = 1,
+					professions = { [164] = { reportedId = 164, name = "Blacksmithing", rank = 30, max = 75 } },
+					recipes = { [2660] = true },
+					bags = { counts = { [2835] = 3 }, observedAt = 1 },
+				},
+			},
+		},
+	}
+end
+
+local function coins(sim)
+	sim.G.C_CurrencyInfo.GetCoinTextureString = function(amount)
+		return amount .. "c"
+	end
+end
+
+local function has(list, text)
+	for _, line in ipairs(list) do
+		if line:find(text, 1, true) then
+			return true
+		end
+	end
+	return false
+end
+
+for _, gamepad in ipairs({ false, true }) do
+	local suffix = gamepad and ", gamepad on" or ", gamepad off"
+	scenario(
+		"Craft now ranks by profit, Shopping lists what to buy and Characters lists the recorded characters" .. suffix,
+		{ stubs = { Auctionator = { prices = { [2835] = 4, [2862] = 30 } } } },
+		function(sim)
+			world(sim)
+			coins(sim)
+			sim:login({ savedVariables = alt() })
+			sim:setGamepad(gamepad)
+			sim:openProfessions(164)
+			sim:advance(0.2)
+			press(sim, tradewindTab(sim))
+			sim:advance(2)
+			local craft = lines(sim)
+			check(
+				has(craft, "Rough Sharpening Stone") and has(craft, "25c"),
+				"Craft now: " .. table.concat(craft, "; ")
+			)
+			check(has(craft, "Altsmith"), "Craft now lists the other character's craft: " .. table.concat(craft, "; "))
+			click(sim, subTab(sim, "Shopping"))
+			sim:advance(2)
+			local shopping = lines(sim)
+			check(has(shopping, "Rough Stone") and has(shopping, "60c"), "Shopping: " .. table.concat(shopping, "; "))
+			click(sim, subTab(sim, "Characters"))
+			sim:advance(2)
+			local characters = lines(sim)
+			check(
+				has(characters, "Altsmith") and has(characters, "Blacksmithing 30, Mining 30"),
+				"Characters: " .. table.concat(characters, "; ")
+			)
+			sim:expectNoErrors(ADDON)
+		end
+	)
+end
 
 -- tools/screenshots.py runs this fixture to capture the widgets opened by the player.
 if os.getenv("TRADEWIND_MOCK_SCENES") ~= "1" then
