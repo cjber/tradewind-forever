@@ -9,7 +9,7 @@ local kitNamespace = {
 	SafeCallFor = function()
 		return {
 			SafeCall = function(_, _, callback, ...)
-				return callback(...)
+				return true, callback(...)
 			end,
 		}
 	end,
@@ -26,17 +26,33 @@ kit.Publish = function(name, api)
 end
 rawset(_G, "ForeverCore", { APIKit = kit })
 
-local timers = {}
-rawset(_G, "C_Timer", {
-	After = function(_, callback)
-		timers[#timers + 1] = callback
-	end,
-})
+-- The kit shows one hidden frame per subscriber when a change is queued; its OnUpdate dispatches once the client's
+-- GetTime has moved on, which it does once per rendered frame. nextFrame stands in for that render.
+local now = 0
+rawset(_G, "GetTime", function()
+	return now
+end)
+local frames = {}
+rawset(_G, "CreateFrame", function()
+	local frame = { scripts = {}, shown = false }
+	function frame:SetScript(name, handler)
+		self.scripts[name] = handler
+	end
+	function frame:Show()
+		self.shown = true
+	end
+	function frame:Hide()
+		self.shown = false
+	end
+	frames[#frames + 1] = frame
+	return frame
+end)
 local function nextFrame()
-	local due = timers
-	timers = {}
-	for _, callback in ipairs(due) do
-		callback()
+	now = now + 1
+	for _, frame in ipairs({ unpack(frames) }) do
+		if frame.shown and frame.scripts.OnUpdate then
+			frame.scripts.OnUpdate(frame, 0)
+		end
 	end
 end
 
