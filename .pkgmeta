@@ -7,6 +7,7 @@ manual-changelog:
 ignore:
   - .agents
   - AGENTS.md
+  - CLAUDE.md
   - tools
   - tests
   - types
