@@ -59,6 +59,13 @@ class RecipeDataTests(unittest.TestCase):
         ]
         self.assertEqual(reagents_by_spell({1001, 1002}, rows), {1001: ((2001, 5),), 1002: None})
 
+    def test_zero_count_reagent_slot_is_ignored(self):
+        rows = [reagent(1001, [(2001, 2), (2002, 0)])]
+        self.assertEqual(reagents_by_spell({1001}, rows), {1001: ((2001, 2),)})
+        for pair in [(0, 3), (2001, -1)]:
+            with self.subTest(pair=pair), self.assertRaisesRegex(ValueError, "contradictory reagent"):
+                reagents_by_spell({1001}, [reagent(1001, [pair])])
+
     def test_output_false_is_retained_and_scaled_yield_is_rejected(self):
         self.assertFalse(output_of(1001, [effect(1001, TRANS_DOOR)]))
         scaled = effect(1001, CREATE_ITEM, item=3001)
