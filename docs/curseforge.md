@@ -1,56 +1,51 @@
-Tradewind Forever adds a Tradewind tab to the Professions window: which recipes pay for each of your characters, counting only what that character holds in its own bags and bank. It lists and explains; it never crafts, buys or posts.
+Tradewind Forever adds a Tradewind tab to the Professions window. It ranks what each of your characters can craft right now from its own bags and bank, by profit per craft, and lists the reagents to buy to make the best ones again. It only lists and explains: it never crafts, buys or posts for you.
 
-Prices come from Auctionator or TradeSkillMaster when you have one installed, and what your other characters hold from Syndicator. Nothing is guessed: with no price source, an auction price is unknown, not zero. Nothing is sent to other players.
+Auction prices come from Auctionator or TradeSkillMaster, and your other characters' bags from Syndicator. All three are optional.
 
 Free, with nothing locked behind it. If it saves you time, you can [sponsor me on GitHub](https://github.com/sponsors/cjber), which takes no fees, or [buy me a coffee on Ko-fi](https://ko-fi.com/cjber). For help and each day's release notes, [join me on Discord](https://discord.gg/FpHugGxRJY).
 
 [![Join me on Discord](https://raw.githubusercontent.com/cjber/tradewind-forever/main/docs/discord-button.png)](https://discord.gg/FpHugGxRJY) [![Sponsor me on GitHub](https://raw.githubusercontent.com/cjber/tradewind-forever/main/docs/github-sponsors-button.png)](https://github.com/sponsors/cjber) [![Support me on Ko-fi](https://raw.githubusercontent.com/cjber/tradewind-forever/main/docs/kofi-button.png)](https://ko-fi.com/cjber)
 
-**Known limitations**
+![The Tradewind tab in the Professions window: crafts each character can make now, with cost, profit and sales per day](https://raw.githubusercontent.com/cjber/tradewind-forever/main/docs/screenshots/craft-now.png)
 
-- A price is never guessed. Without Auctionator or TradeSkillMaster, an auction price is unknown and shown as ?, not zero; unknown amounts are left out of every total.
-- A character you have not logged in to with Tradewind installed shows as not scanned, and a bank you have not opened since installing counts as unknown holdings.
-- Holdings come from the client's own counts, or Syndicator when it knows the character. Without Syndicator, a character's bank is counted from the client's cached bank contents, which has not been confirmed on the Forever client; equipped items count as held only without Syndicator.
-- A merchant's price is only known after you have opened that merchant's window once.
-- Recipes and sell prices are bundled from the game's data at one client build.
-- Auction house cut and sales per day follow SkillUp Forever's figures and have not been re-checked on the Forever client.
-- The client refuses an addon opening the Professions window, so /tradewind asks you to open it and then shows the tab.
+Every craft your characters can make from what they hold, best profit first.
 
-![Craft now: what your characters can make from their bags, with cost and profit](https://raw.githubusercontent.com/cjber/tradewind-forever/main/docs/screenshots/craft-now.png)
+![A craft row's tooltip with each reagent, what is held, the reagents' worth, the sale price and the profit per craft](https://raw.githubusercontent.com/cjber/tradewind-forever/main/docs/screenshots/craft-now-tooltip.png)
 
-Craft now lists what your characters can make from what they hold, by profit. A count with "+" means the bank has not been seen yet, so the bags alone were counted.
+Hover a row to see where its cost and profit come from.
 
-![A craft row's tooltip: each reagent with what is held, mats worth, sale price and profit per craft](https://raw.githubusercontent.com/cjber/tradewind-forever/main/docs/screenshots/craft-now-tooltip.png)
+![The Shopping list: reagents to buy, how many, and whether the auction house or a shop sells them](https://raw.githubusercontent.com/cjber/tradewind-forever/main/docs/screenshots/shopping.png)
 
-Hover a row for its reagents, what each is worth and where the item sells best.
+What to buy to make the best rows again, and where to buy it.
 
-![Shopping: the reagents to buy to make the best rows again](https://raw.githubusercontent.com/cjber/tradewind-forever/main/docs/screenshots/shopping.png)
+![The Characters list: each character's professions, recipe count and when its bags and bank were last seen](https://raw.githubusercontent.com/cjber/tradewind-forever/main/docs/screenshots/characters.png)
 
-Shopping lists the reagents to buy to make the best rows again, priced from the auction house or a merchant.
+What is recorded for each character, and how fresh it is.
 
-![Characters: each character's professions, recipes and how long ago its bags and bank were seen](https://raw.githubusercontent.com/cjber/tradewind-forever/main/docs/screenshots/characters.png)
-
-Characters shows what each of your characters knows and how fresh its counts are.
-
-![The /tradewind report](https://raw.githubusercontent.com/cjber/tradewind-forever/main/docs/screenshots/report.png)
-
-`/tradewind report` sums up what the addon has recorded.
-
-These images are generated previews of the Tradewind Forever UI.
+These images are captures from the game client.
 
 ## Features
 
-- **Craft now.** Each character's recipes it can make now, ranked by profit per craft.
-- **Shopping.** The reagents to buy to make the best rows again.
-- **Characters.** What is recorded for each of your characters.
-- **Report.** `/tradewind` or `/tw` shows a report to copy into a bug report: versions, what the addon found, and any errors it caught.
-- **Price sources.** Reads Auctionator and TradeSkillMaster through their public APIs when installed.
-- **Other characters.** Reads what your other characters hold from Syndicator when installed.
+- **Craft now.** Ranks each character's recipes by profit per craft, counting only that character's own bags and bank.
+- **Recipe tooltips.** Each reagent with how many you hold, the sale price after the auction house cut and the profit.
+- **Shopping.** The reagents to buy to make the best rows again, priced at the auction house or at a merchant you have visited.
+- **Characters.** Each character's professions, recipe count and when its bags and bank were last seen.
+- **Search.** Narrows the open list as you type.
+- **No guessed numbers.** A price or holding the addon does not know shows as ? and is left out of every total, never counted as zero.
+
+A character counts once you have logged in to it with the addon installed, and its bank once you have opened it.
+
+## Prices
+
+Auction prices come from Auctionator or TradeSkillMaster; without either they show as ?. Merchant prices are recorded from every merchant window you open. Vendor sell prices come from the game's own item data, and sales per day from TradeSkillMaster.
 
 ## Usage
 
-- `/tradewind` or `/tw` opens the Tradewind tab in the Professions window.
-- For a bug report, paste `/tradewind report`.
+Open any profession and click the Tradewind tab on the right of the window, or type `/tradewind` (`/tw`) with a profession open. The addon compartment opens it too.
+
+For a bug report, paste `/tradewind report`.
+
+Translated into German, French, Spanish, Brazilian Portuguese, Russian, Korean and Chinese (machine translated; corrections welcome through the [translation form](https://github.com/cjber/tradewind-forever/issues/new?template=translation.yml)).
 
 <!-- forever-family:start -->
 
