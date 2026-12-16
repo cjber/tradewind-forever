@@ -6,12 +6,12 @@ benchmarks run the offline spec harness the specs use, which stubs the client AP
 
 - Keep a change only when it speeds up a file the TOC loads or the gate itself. A change to a spec, a
   bench or other measuring code is not a speed-up.
-- Every change must pass the full gate in `AGENTS.md` under "Commands", with lua-language-server
-  3.19.1 and stylua 2.5.2 first on `PATH`, the versions CI uses.
+- Every change must pass the full gate in `AGENTS.md` under "Commands", with the lua-language-server
+  and StyLua versions `tools/toolchain.json` pins first on `PATH`.
 - Generated data (`Data/Recipes.lua`, `Data/Credits.lua`, `tools/data/`), translations (`Locales/`), pinned contracts (`types/`) and the vendored
   `tools/forever_tools/` are never edited by hand.
 - Commit only the files the change needs: no profiler output or scratch files.
-- Never use the network, and never start the game, Battle.net, Lutris or Wine.
+- Use no network beyond the pinned fetches the gate and `prepare` make, and never start the game, Battle.net, Lutris or Wine.
 
 ## On pull requests
 

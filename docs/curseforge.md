@@ -31,13 +31,13 @@ These images are captures from the game client.
 - **Shopping.** The reagents to buy to make the best rows again, priced at the auction house or at a merchant you have visited.
 - **Characters.** Each character's professions, recipe count and when its bags and bank were last seen.
 - **Search.** Narrows the open list as you type.
-- **No guessed numbers.** A price or holding the addon does not know shows as ? and is left out of every total, never counted as zero.
+- **No guessed numbers.** A price or holding the addon does not know shows as ? (sales per day as -) and is left out of every total, never counted as zero.
 
-A character counts once you have logged in to it with the addon installed, and its bank once you have opened it.
+A character is listed once you have opened its professions with the addon installed. Until you open its bank, it is counted from its bags only, and its craft counts carry a +.
 
 ## Prices
 
-Auction prices come from Auctionator or TradeSkillMaster; without either they show as ?. Merchant prices are recorded from every merchant window you open. Vendor sell prices come from the game's own item data, and sales per day from TradeSkillMaster.
+Auction prices come from Auctionator or TradeSkillMaster; without either they show as ?. Merchant prices are recorded from every merchant window you open, for items sold for gold, and used when cheaper than the auction house. Vendor sell prices come from the game's own item data, and sales per day from TradeSkillMaster.
 
 ## Usage
 

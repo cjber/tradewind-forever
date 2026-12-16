@@ -32,8 +32,7 @@ benchmarks:
     critical: false
     title: "The load graph and lint pass, including LuaLS"
     run: "tools/typecheck.sh"
-    # About 22 s a run, so three samples rather than ten: the number is stable enough and the
-    # patrol should not spend four minutes per cycle re-running the linter.
+    # LuaLS is slow, so three samples rather than ten.
     iterations: 3
     profile: { enabled: false }
 agents:

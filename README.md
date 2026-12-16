@@ -22,7 +22,7 @@ Every craft your characters can make from what they hold, best profit first.
 - **Shopping** lists the reagents to buy to make the best rows again, each priced at the auction house or at a merchant you have visited.
 - **Characters** shows each character's professions, how many recipes are recorded and when its bags and bank were last seen.
 - **Search** narrows the open list as you type.
-- **No guessed numbers.** A price or holding the addon does not know shows as `?` and is left out of every total, never counted as zero.
+- **No guessed numbers.** A price or holding the addon does not know shows as `?` (sales per day as `-`) and is left out of every total, never counted as zero.
 
 <p align="center"><img src="https://raw.githubusercontent.com/cjber/tradewind-forever/main/docs/screenshots/craft-now-tooltip.png" width="640" alt="A craft row's tooltip with each reagent, what is held, the reagents' worth, the sale price and the profit per craft"></p>
 
@@ -49,18 +49,18 @@ Open any profession and click the Tradewind tab on the right of the window.
 | `/tradewind`, `/tw` | Show the Tradewind tab (also from the addon compartment). Open a profession first: the game does not let an addon open the Professions window |
 | `/tradewind report` | Show a report to copy into a bug report |
 
-Log in to each character once, and open its bank, so its holdings are counted.
+Open each character's professions once so its recipes are recorded, and its bank once so the bank is counted too.
 
 ## Prices
 
 - **Auction prices** come from Auctionator or TradeSkillMaster when one is installed. Without either, auction prices show as `?`.
-- **Merchant prices** are recorded from every merchant window you open, so a reagent sold by a vendor is priced once you have visited one.
+- **Merchant prices** are recorded from every merchant window you open, for items sold for gold. A reagent is priced at the merchant when that is cheaper than the auction house.
 - **Sell prices** to a vendor come from the game's own item data.
 - **Sales per day** come from TradeSkillMaster when installed.
 
 ## Known limitations
 
-- A character shows as not scanned until you log in to it with the addon installed, and its bank counts as unknown until you open it.
+- A character shows as not scanned until you open its professions with the addon installed. Until you open its bank, it is counted from its bags only, and its craft counts carry a `+`.
 - Without Syndicator, a character's bank is counted from the game's cached bank contents, and equipped items count as held.
 - Recipes and vendor sell prices are bundled from the game's data; what the game shows in a window wins over them.
 
