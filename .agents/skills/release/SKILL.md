@@ -7,8 +7,8 @@ description: "Prepare, publish and verify a complete Tradewind Forever release. 
 
 Run from the repository root. Read `AGENTS.md`, then the suite skills in `cjber/forever-core`
 (`.agents/skills/wow-forever-addon` and `.agents/skills/wow-addon-publish`).
-Also read the `copywriting` skill for README, store, release-note and UI copy, and
-`wow-mock-screenshots` for images. These supply the shared standards and store procedures;
+Also read the `copywriting` skill for README, store, release-note and UI copy.
+These supply the shared standards and store procedures;
 this checklist supplies the release completion criteria. Use the user's existing
 authorization. A preparation-only request ends before tags or uploads.
 
@@ -42,12 +42,12 @@ authorization. A preparation-only request ends before tags or uploads.
    commands and companion requirements with the behaviour being released. Remove
    stale claims and broken links. Run the shared `wow-forever-addon/check_copy.py`
    on both copy files. Keep README/store copy within the shared length limits.
-5. Set `WOWMOCK` to the installed mock library and run `python3 tools/screenshots.py`
-   twice, requiring identical output bytes. Inspect the actual images at readable
-   size, including the changed features and empty/error states. Commit the current
-   images and screenshot manifest where present; remove obsolete images and their
-   references. Regenerate icon art if changed. Check README image links against
-   the files that will exist on main.
+5. When the UI changed, request new gallery captures from the in-game agent
+   (`forever-dev/tools/headless/in-game.md`, a `check` naming each image in
+   `docs/screenshots/`), replace the images, then run
+   `python3 tools/check_screenshots.py --record`. Inspect each capture at readable
+   size; remove obsolete images and their references. Regenerate icon art if
+   changed. Check README image links against the files that will exist on main.
 6. Record the intended store summary, description, logo and gallery set with exact
    filenames, captions and order. Use current committed assets for GitHub
    and CurseForge. Gallery refresh includes replacing stale screenshots and

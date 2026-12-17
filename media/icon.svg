@@ -26,9 +26,25 @@
   <rect x="6" y="6" width="244" height="244" rx="28" fill="url(#gold)"/>
   <rect x="16" y="16" width="224" height="224" rx="20" fill="url(#bg)"/>
 
-  <!-- Emblem: a ship under sail. Layers: shadow, body, shine; fitted inside x 32-224, y 30-218. -->
-  <path d="M120 40 C170 80 188 130 190 168 H120 Z M108 56 C80 90 66 128 62 168 H108 Z M52 180 H204 L184 210 H72 Z" fill="#000" opacity="0.45" transform="translate(4 5)"/>
-  <path d="M120 40 C170 80 188 130 190 168 H120 Z M108 56 C80 90 66 128 62 168 H108 Z M52 180 H204 L184 210 H72 Z" fill="url(#emblem)" stroke="#5a360c" stroke-width="5" stroke-linejoin="round"/>
-  <path d="M126 64 C158 92 170 120 174 150 H126 Z" fill="url(#shine)"/>
-  <path d="M60 190 H196" fill="none" stroke="#5a360c" stroke-width="5" stroke-linecap="round"/>
+  <!-- Emblem: a trading ship, one billowing sail with an embossed coin. Layers: shadow, body, shine; fitted inside x 32-224, y 30-218. -->
+  <defs>
+    <path id="sail" d="M60 52 H196 C210 88 210 124 196 158 Q128 180 60 158 C46 124 46 88 60 52 Z"/>
+    <path id="hull" d="M30 158 L54 170 H202 L226 158 C220 192 198 212 168 212 H88 C58 212 36 192 30 158 Z"/>
+    <path id="flag" d="M136 32 L176 42 L136 52 Z"/>
+    <rect id="mast" x="120" y="36" width="16" height="140" rx="5"/>
+  </defs>
+  <g transform="translate(4 5)" fill="#000" opacity="0.45">
+    <use href="#mast"/><use href="#flag"/><use href="#sail"/><use href="#hull"/>
+  </g>
+  <g stroke="#5a360c" stroke-width="5" stroke-linejoin="round">
+    <use href="#mast" fill="url(#gold)"/>
+    <use href="#flag" fill="url(#emblem)"/>
+    <use href="#sail" fill="url(#emblem)"/>
+    <path d="M66 62 H190 C200 90 200 118 188 142 Q128 160 68 142 C56 118 56 90 66 62 Z" fill="url(#shine)" stroke="none"/>
+    <circle cx="128" cy="98" r="34" fill="url(#gold)"/>
+    <circle cx="128" cy="98" r="22" fill="url(#emblem)" stroke-width="4"/>
+    <path d="M128 84 L140 98 L128 112 L116 98 Z" fill="#5a360c" stroke="none"/>
+    <use href="#hull" fill="url(#emblem)"/>
+      </g>
+  <path d="M62 176 H194 C190 184 184 190 176 192 H80 C72 190 66 184 62 176 Z" fill="url(#shine)"/>
 </svg>

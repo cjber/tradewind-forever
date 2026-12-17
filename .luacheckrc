@@ -13,6 +13,7 @@ globals = {
 read_globals = {
 	"C_AddOns",
 	"CreateFrame",
+	"GetLocale",
 	"ForeverCore",
 	"Auctionator",
 	"C_CurrencyInfo",

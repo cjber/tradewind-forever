@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Fail when a mock screenshot is older than what it shows (WFA-9, forever_tools.screens).
+"""Fail when a gallery capture is older than what it shows (WFA-9, forever_tools.screens).
 
-The gallery renders come from tools/screenshots.py. The freshness check hashes the renderer, simulator scenario,
-model, phrases and widgets to detect a stale mock.
+The gallery images are captures from the game client. The freshness check hashes the model, phrases, widgets and
+the simulator scenario that walks the same pages, so a change to any of them asks for new captures.
 
     python3 tools/check_screenshots.py           # CI: fail on a stale image
-    python3 tools/check_screenshots.py --record  # after the mocks are rendered again
+    python3 tools/check_screenshots.py --record  # after the captures are retaken
 """
 
 import functools
@@ -25,7 +25,6 @@ SOURCES = (
     "Locales/enUS.lua",
     "media/Icon.tga",
     "tests/sim/professions_page_scenario.lua",
-    "tools/screenshots.py",
     "UI/Characters.lua",
     "UI/CraftNow.lua",
     "UI/Format.lua",

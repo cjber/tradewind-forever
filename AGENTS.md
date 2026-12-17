@@ -62,7 +62,7 @@ how one behaves ships as a CurseForge beta first.
 
 - Click the Tradewind side tab in the Professions window, or type `/tradewind`, and the page opens: `tests/sim/professions_page_scenario.lua`
 - Craft now ranks what each character can make from its own bags by profit per craft: `tests/sim/professions_page_scenario.lua`
-- Search narrows the list by recipe name, and clearing it brings the rows back: `tests/sim/professions_page_scenario.lua`
+- Search narrows the list by recipe or character name, and clearing it brings the rows back: `tests/sim/professions_page_scenario.lua`
 - Shopping lists the reagents to buy, priced where you buy them: `tests/sim/professions_page_scenario.lua`
 - Characters shows what is recorded for each character: `tests/sim/professions_page_scenario.lua`
 - Clicking a native Professions tab takes the window back from the page: `tests/sim/professions_page_scenario.lua`

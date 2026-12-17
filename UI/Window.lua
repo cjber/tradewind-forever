@@ -338,9 +338,6 @@ local function Attach()
 	end)
 	Window.lines = {}
 	Window.empty = Text(inset, "GameFontDisableSmall", 12, -42, 560)
-	Window.footer = Text(page, "GameFontHighlight", 22, -0, 400)
-	Window.footer:ClearAllPoints()
-	Window.footer:SetPoint("BOTTOMLEFT", 22, 16)
 	local shopping = CreateFrame("Button", nil, page, "SharedButtonSmallTemplate")
 	shopping:SetSize(150, 24)
 	shopping:SetPoint("BOTTOMRIGHT", -14, 10)
@@ -349,6 +346,12 @@ local function Attach()
 		Choose(TABS[2])
 	end)
 	Window.shoppingButton = shopping
+	-- The footer runs up to the button, so the window's width decides how much of it shows.
+	Window.footer = page:CreateFontString(nil, "OVERLAY", "GameFontHighlight")
+	Window.footer:SetPoint("BOTTOMLEFT", 22, 16)
+	Window.footer:SetPoint("RIGHT", shopping, "LEFT", -12, 0)
+	Window.footer:SetJustifyH("LEFT")
+	Window.footer:SetWordWrap(false)
 	Window.tab = ProfessionTabs.Register("tradewind", {
 		icon = ns.ICON,
 		tooltip = L["Tradewind Forever"],

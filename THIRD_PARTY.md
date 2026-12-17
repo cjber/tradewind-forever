@@ -31,7 +31,7 @@ licence, and whether any of it reaches the zip players install. The addon itself
 | `docs/github-sponsors-button.png` | The GitHub Sponsors button in the README and store description; drawn here to match the Ko-fi button, with the heart from GitHub's [Octicons](https://github.com/primer/octicons) and the Adwaita Sans font | None | Octicons: MIT; Adwaita Sans: SIL OFL 1.1 |
 | `docs/discord-button.png` | The Discord button on the store page; drawn in forever-core with Discord's logo from [Simple Icons](https://simpleicons.org) and the Adwaita Sans font | None | Simple Icons: CC0; Adwaita Sans: SIL OFL 1.1; the logo is Discord's, used to link to a Discord server |
 
-CI tools (StyLua, ruff, ty, luacheck, lua-language-server, actionlint, zizmor, gitleaks, the BigWigs packager) are pinned in `.github/workflows/` and `tools/typecheck.sh`, except luajit and luacheck, which come from the runner's apt; they build and check the addon and are never part of it.
+CI tools (LuaJIT, luacheck, lua-language-server, StyLua, gitleaks, ruff, ty, actionlint, zizmor, speedpatrol, the BigWigs packager) are pinned in `tools/toolchain.json`, `tools/pyproject.toml` and `.github/workflows/`; they build and check the addon and are never part of it.
 
 ## Players
 
