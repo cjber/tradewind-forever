@@ -2,10 +2,6 @@ Tradewind Forever adds a Tradewind tab to the Professions window. It ranks what 
 
 Auction prices come from Auctionator or TradeSkillMaster, and your other characters' bags from Syndicator. All three are optional.
 
-Free, with nothing locked behind it. If it saves you time, you can [sponsor me on GitHub](https://github.com/sponsors/cjber), which takes no fees, or [buy me a coffee on Ko-fi](https://ko-fi.com/cjber). For help and each day's release notes, [join me on Discord](https://discord.gg/FpHugGxRJY).
-
-[![Join me on Discord](https://raw.githubusercontent.com/cjber/tradewind-forever/main/docs/discord-button.png)](https://discord.gg/FpHugGxRJY) [![Sponsor me on GitHub](https://raw.githubusercontent.com/cjber/tradewind-forever/main/docs/github-sponsors-button.png)](https://github.com/sponsors/cjber) [![Support me on Ko-fi](https://raw.githubusercontent.com/cjber/tradewind-forever/main/docs/kofi-button.png)](https://ko-fi.com/cjber)
-
 ![The Tradewind tab: crafts from every character and profession, with how many each can make, cost, profit and sales per day](https://raw.githubusercontent.com/cjber/tradewind-forever/main/docs/screenshots/craft-now.png)
 
 Every craft your characters can make from what they hold, best profit first.
@@ -75,6 +71,10 @@ For help, ideas and each day's release notes, join [cjber's Workshop on Discord]
 Thanks to everyone who reports a bug or asks for a feature.
 
 <!-- forever-credits:end -->
+
+Free, with nothing locked behind it. If it saves you time, you can [sponsor me on GitHub](https://github.com/sponsors/cjber), which takes no fees, or [buy me a coffee on Ko-fi](https://ko-fi.com/cjber). For help and each day's release notes, [join me on Discord](https://discord.gg/FpHugGxRJY).
+
+[![Join me on Discord](https://raw.githubusercontent.com/cjber/tradewind-forever/main/docs/discord-button.png)](https://discord.gg/FpHugGxRJY) [![Sponsor me on GitHub](https://raw.githubusercontent.com/cjber/tradewind-forever/main/docs/github-sponsors-button.png)](https://github.com/sponsors/cjber) [![Support me on Ko-fi](https://raw.githubusercontent.com/cjber/tradewind-forever/main/docs/kofi-button.png)](https://ko-fi.com/cjber)
 
 Source code and issues: [github.com/cjber/tradewind-forever](https://github.com/cjber/tradewind-forever). Licence: GPL-3.0-or-later.
 
