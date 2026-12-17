@@ -11,7 +11,7 @@ See which recipes pay for each of your characters, from what they hold, in the P
 
 Tradewind Forever adds a Tradewind tab to the Professions window. It ranks what each of your characters can craft right now from its own bags and bank, by profit per craft, and lists the reagents to buy to make the best ones again. It only lists and explains: it never crafts, buys or posts for you.
 
-<p align="center"><img src="https://raw.githubusercontent.com/cjber/tradewind-forever/main/docs/screenshots/craft-now.png" width="640" alt="The Tradewind tab in the Professions window: crafts each character can make now, with cost, profit and sales per day"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/cjber/tradewind-forever/main/docs/screenshots/craft-now.png" width="640" alt="The Tradewind tab: crafts from every character and profession, with how many each can make, cost, profit and sales per day"></p>
 
 Every craft your characters can make from what they hold, best profit first.
 
@@ -24,11 +24,11 @@ Every craft your characters can make from what they hold, best profit first.
 - **Search** narrows the open list as you type.
 - **No guessed numbers.** A price or holding the addon does not know shows as `?` (sales per day as `-`) and is left out of every total, never counted as zero.
 
-<p align="center"><img src="https://raw.githubusercontent.com/cjber/tradewind-forever/main/docs/screenshots/craft-now-tooltip.png" width="640" alt="A craft row's tooltip with each reagent, what is held, the reagents' worth, the sale price and the profit per craft"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/cjber/tradewind-forever/main/docs/screenshots/craft-now-tooltip.png" width="640" alt="A row's tooltip: each reagent and how many are held, their worth, the auction price after the cut, vendor price and profit"></p>
 
 Hover a row to see where its cost and profit come from.
 
-<p align="center"><img src="https://raw.githubusercontent.com/cjber/tradewind-forever/main/docs/screenshots/shopping.png" width="640" alt="The Shopping list: reagents to buy, how many, and whether the auction house or a shop sells them"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/cjber/tradewind-forever/main/docs/screenshots/shopping.png" width="640" alt="The Shopping list: reagents to buy, how many, the price each and in total, and where to buy them, with ? where no price is known"></p>
 
 What to buy to make the best rows again, and where to buy it.
 

@@ -6,15 +6,15 @@ Free, with nothing locked behind it. If it saves you time, you can [sponsor me o
 
 [![Join me on Discord](https://raw.githubusercontent.com/cjber/tradewind-forever/main/docs/discord-button.png)](https://discord.gg/FpHugGxRJY) [![Sponsor me on GitHub](https://raw.githubusercontent.com/cjber/tradewind-forever/main/docs/github-sponsors-button.png)](https://github.com/sponsors/cjber) [![Support me on Ko-fi](https://raw.githubusercontent.com/cjber/tradewind-forever/main/docs/kofi-button.png)](https://ko-fi.com/cjber)
 
-![The Tradewind tab in the Professions window: crafts each character can make now, with cost, profit and sales per day](https://raw.githubusercontent.com/cjber/tradewind-forever/main/docs/screenshots/craft-now.png)
+![The Tradewind tab: crafts from every character and profession, with how many each can make, cost, profit and sales per day](https://raw.githubusercontent.com/cjber/tradewind-forever/main/docs/screenshots/craft-now.png)
 
 Every craft your characters can make from what they hold, best profit first.
 
-![A craft row's tooltip with each reagent, what is held, the reagents' worth, the sale price and the profit per craft](https://raw.githubusercontent.com/cjber/tradewind-forever/main/docs/screenshots/craft-now-tooltip.png)
+![A row's tooltip: each reagent and how many are held, their worth, the auction price after the cut, vendor price and profit](https://raw.githubusercontent.com/cjber/tradewind-forever/main/docs/screenshots/craft-now-tooltip.png)
 
 Hover a row to see where its cost and profit come from.
 
-![The Shopping list: reagents to buy, how many, and whether the auction house or a shop sells them](https://raw.githubusercontent.com/cjber/tradewind-forever/main/docs/screenshots/shopping.png)
+![The Shopping list: reagents to buy, how many, the price each and in total, and where to buy them, with ? where no price is known](https://raw.githubusercontent.com/cjber/tradewind-forever/main/docs/screenshots/shopping.png)
 
 What to buy to make the best rows again, and where to buy it.
 
