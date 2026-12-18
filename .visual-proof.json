@@ -1,10 +1,10 @@
 {
-  "input_digest": "a32838bdc67cf97aa3ff58ed07fd7bd43ebe2d8836c239ac2566e7dcf9ad078d",
-  "runtime_sha256": "a32838bdc67cf97aa3ff58ed07fd7bd43ebe2d8836c239ac2566e7dcf9ad078d",
-  "candidate": "de9b1834050cdebbf6c1db4b660f2355082cce08a3ee409fb512500ec5bd6956",
-  "client_build": "1.60.1.71427 (Interface 16001)",
+  "input_digest": "391ad8e854a06101403e579dca0f2cfdc8971d0af363e7c66e2c90d6b267511d",
+  "runtime_sha256": "391ad8e854a06101403e579dca0f2cfdc8971d0af363e7c66e2c90d6b267511d",
+  "candidate": "c729e275ccb752c024e6177fe986c6891e66e9a4c969460052848df7267ba3d5",
+  "client_build": "1.60.1.71542 (Interface 16001)",
   "tested_artifact": "source-tree",
-  "source_commit": "94827f656a43cc33b1b03b1d2fc668199d94b919",
+  "source_commit": "3e404c9a8300d6ffb363a695206627d2ae605c67",
   "flows": [
     {
       "name": "craft now",
@@ -23,12 +23,12 @@
   ],
   "images": [
     {
-      "url": "https://gist.githubusercontent.com/cjber/7c62c58777300f29e04552a72aa2b773/raw/631e4c109ebd99f382af7602e85f6e2f36b0d3d5/1-craft-now.png",
-      "sha256": "2a64e537a28347fd75473a362d812754344e729f456b80b2c2c72c7fa1a0e942"
+      "url": "https://gist.githubusercontent.com/cjber/d50294f3cfb6dd3c5d65108016d72f7b/raw/712df540da3caf7d809eba1222e56bb6c9871bc0/1-craft-now.png",
+      "sha256": "b3b85c189175bde9b6500dfcf2af45a25255ab45b43846feb03cc1f5ec720b11"
     },
     {
-      "url": "https://gist.githubusercontent.com/cjber/7c62c58777300f29e04552a72aa2b773/raw/631e4c109ebd99f382af7602e85f6e2f36b0d3d5/2-shopping.png",
-      "sha256": "90c535e8f4ffc6edeb24631aa2224a956100f11c6d0fb4fd65e9626f650cff9b"
+      "url": "https://gist.githubusercontent.com/cjber/d50294f3cfb6dd3c5d65108016d72f7b/raw/712df540da3caf7d809eba1222e56bb6c9871bc0/2-shopping.png",
+      "sha256": "5a79254b09d1302d8cf36a43bfe99df221bee1bb6298ec1428d5e3297013fc58"
     }
   ]
 }
