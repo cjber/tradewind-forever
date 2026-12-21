@@ -57,8 +57,7 @@ Release: `.agents/skills/release/SKILL.md`.
 
 ## Core flows
 
-The flows players rely on, each walked by a scenario that must stay green (WFA-41). A change to
-how one behaves ships as a CurseForge beta first.
+The flows players rely on; WFA-41 says how a change to one ships.
 
 - Click the Tradewind side tab in the Professions window, or type `/tradewind`, and the page opens: `tests/sim/professions_page_scenario.lua`
 - Craft now ranks what each character can make from its own bags by profit per craft: `tests/sim/professions_page_scenario.lua`
