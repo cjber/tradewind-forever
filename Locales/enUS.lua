@@ -49,6 +49,7 @@ ns.L = {
 	["No buying price known"] = true,
 	["No character recorded yet"] = true,
 	["No price known for this item"] = true,
+	["Nothing matches your search"] = true,
 	["Nothing to buy for the best rows"] = true,
 	["Nothing to craft from what your characters hold"] = true,
 	["Open this character's professions to record its recipes."] = true,
