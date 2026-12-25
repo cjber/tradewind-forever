@@ -49,6 +49,7 @@ L["Merchant"] = "Mercador"
 L["No buying price known"] = "Nenhum preço de compra conhecido"
 L["No character recorded yet"] = "Nenhum personagem registrado ainda"
 L["No price known for this item"] = "Nenhum preço conhecido para este item"
+L["Nothing matches your search"] = "Nada corresponde à sua busca"
 L["Nothing to buy for the best rows"] = "Nada para comprar para as melhores linhas"
 L["Nothing to craft from what your characters hold"] = "Nada para criar com o que seus personagens possuem"
 L["Open this character's professions to record its recipes."] =

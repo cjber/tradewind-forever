@@ -173,6 +173,29 @@ local function subTab(sim, label)
 	error("no " .. label .. " tab on the page", 2)
 end
 
+local function emptyText(sim, wanted)
+	for _, child in ipairs({ page(sim):GetChildren() }) do
+		for _, region in ipairs({ child:GetRegions() }) do
+			if region.GetText and region:IsShown() and region:GetText() == wanted then
+				return true
+			end
+		end
+	end
+	return false
+end
+
+-- On the open tab: a search with no match says so, and clearing it brings the same rows back.
+local function searchNoMatch(sim)
+	local box, before = searchBox(sim), lines(sim)
+	check(#before > 0, "no rows to search")
+	box:SetText("zzz")
+	sim:advance(0.1)
+	check(#lines(sim) == 0 and emptyText(sim, "Nothing matches your search"), "no-match line not shown")
+	box:SetText("")
+	sim:advance(0.1)
+	check(table.concat(lines(sim), "; ") == table.concat(before, "; "), "clearing the search lost rows")
+end
+
 local function click(sim, button)
 	sim.widgets.dispatch(button, "OnClick", "LeftButton")
 	sim:advance(0.1)
@@ -204,6 +227,11 @@ scenario("the side tab opens the Tradewind page, its three tabs, search and the 
 	-- Shopping and Characters.
 	click(sim, subTab(sim, "Shopping"))
 	check(page(sim):IsVisible(), "the Shopping tab closed the page")
+	-- A tab with nothing to list keeps its own text while something is searched.
+	box:SetText("zzz")
+	sim:advance(0.1)
+	check(emptyText(sim, "Nothing to buy for the best rows"), "an empty tab lost its own text")
+	box:SetText("")
 	click(sim, subTab(sim, "Characters"))
 	local characters = lines(sim)
 	check(
@@ -338,10 +366,12 @@ for _, gamepad in ipairs({ false, true }) do
 				"Craft now: " .. table.concat(craft, "; ")
 			)
 			check(has(craft, "Altsmith"), "Craft now lists the other character's craft: " .. table.concat(craft, "; "))
+			searchNoMatch(sim)
 			click(sim, subTab(sim, "Shopping"))
 			sim:advance(2)
 			local shopping = lines(sim)
 			check(has(shopping, "Rough Stone") and has(shopping, "60c"), "Shopping: " .. table.concat(shopping, "; "))
+			searchNoMatch(sim)
 			click(sim, subTab(sim, "Characters"))
 			sim:advance(2)
 			local characters = lines(sim)
@@ -349,6 +379,7 @@ for _, gamepad in ipairs({ false, true }) do
 				has(characters, "Altsmith") and has(characters, "Blacksmithing 30, Mining 30"),
 				"Characters: " .. table.concat(characters, "; ")
 			)
+			searchNoMatch(sim)
 			sim:expectNoErrors(ADDON)
 		end
 	)

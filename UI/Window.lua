@@ -236,7 +236,8 @@ function Window.Refresh()
 		Window.list:SetHeight(1)
 		return
 	end
-	local entries = tab.Entries(result, ForeverCore.Text.Fold(Window.search:GetText()))
+	local query = ForeverCore.Text.Fold(Window.search:GetText())
+	local entries = tab.Entries(result, query)
 	for index, entry in ipairs(entries) do
 		local line = Line(index)
 		Layout(line)
@@ -249,6 +250,9 @@ function Window.Refresh()
 	end
 	Window.list:SetHeight(math.max(1, #entries * ROW_HEIGHT))
 	Window.empty:SetText(tab.empty)
+	if #entries == 0 and query ~= "" and #tab.Entries(result, "") > 0 then
+		Window.empty:SetText(L["Nothing matches your search"])
+	end
 	Window.empty:SetShown(#entries == 0)
 	Window.summary:SetText(Summary(result))
 	Window.footer:SetText(tab.Footer(result))

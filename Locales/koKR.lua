@@ -52,6 +52,7 @@ L["Merchant"] = "상인"
 L["No buying price known"] = "구매 가격을 알 수 없음"
 L["No character recorded yet"] = "아직 기록된 캐릭터가 없습니다"
 L["No price known for this item"] = "이 아이템의 가격을 알 수 없음"
+L["Nothing matches your search"] = "검색과 일치하는 항목이 없습니다"
 L["Nothing to buy for the best rows"] = "최고 줄에 구매할 것이 없습니다"
 L["Nothing to craft from what your characters hold"] =
 	"캐릭터가 보유한 것으로 제작할 수 있는 것이 없습니다"

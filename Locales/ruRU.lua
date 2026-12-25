@@ -53,6 +53,7 @@ L["Merchant"] = "Торговец"
 L["No buying price known"] = "Цена покупки неизвестна"
 L["No character recorded yet"] = "Персонажи ещё не записаны"
 L["No price known for this item"] = "Цена этого предмета неизвестна"
+L["Nothing matches your search"] = "Ничего не соответствует вашему поиску"
 L["Nothing to buy for the best rows"] = "Для лучших строк нечего покупать"
 L["Nothing to craft from what your characters hold"] =
 	"Из того, что есть у персонажей, нечего создать"
