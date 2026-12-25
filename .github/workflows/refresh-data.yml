@@ -62,7 +62,7 @@ jobs:
           python3 tools/check_generated.py --offline
       # Every tool version below lives in this checkout's tools/toolchain.json, which the action reads (its manifest
       # input defaults to that file, resolved against the workspace) and installs and verifies each pin from.
-      - uses: cjber/forever-core/.github/actions/toolchain@9380389a2d2082f75f50c45fa3cb6d810a7acfb2 # main
+      - uses: cjber/forever-core/.github/actions/toolchain@9701fc4bdbaeed03240c831ff4e7f78f2c4511ae # main
         if: steps.pins.outputs.moved != ''
         with:
           tools: lua stylua
